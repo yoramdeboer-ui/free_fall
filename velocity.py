@@ -2,4 +2,5 @@
 gravity = 9.81
 time = 2.0
 velocity = gravity * time
-print("After", time, "s a free falling object reaches", velocity, "m/s"
+print("After", time, "s a free falling object reaches", velocity, "m/s")
+
