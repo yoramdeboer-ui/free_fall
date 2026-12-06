@@ -1,4 +1,5 @@
 *.png
 plots/
 *.log
+data/
 
