@@ -1,4 +1,4 @@
-# Final velocity of an object fropped from a given height
+# Final velocity of an object dropped from a given height: v = sqrt(2 * g * h)
 
 gravity = 9.81
 height =20
