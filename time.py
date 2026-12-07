@@ -1,4 +1,4 @@
-gravity = 9.81
+gravity = 24.79
 height  = 10
 import math
 time = math.sqrt(2*height/gravity)
