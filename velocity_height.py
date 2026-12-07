@@ -5,4 +5,5 @@ height =20
 import math
 velocity = math.sqrt(2 * gravity * height)
 print("An object dropped from", height, "m hits the ground at", velocity, "m/s")
-
+velocity_kmh = velocity * 3.6
+print("or", velocity_kmh, "km/h")
